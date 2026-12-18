@@ -86,7 +86,7 @@ agent2.about_agent()
 
 
 
-# # Building two Agents. Let one introduce itself by calling it with 'agent1.introduction()', and the other returning a readable text with '__str__()' and print it out 'print(agent2)'.
+## Building two Agents. Let one introduce itself by calling it with 'agent1.introduction()', and the other returning a readable text with '__str__()' and print it out 'print(agent2)'.
 
 # class AIAgent():
 #     def __init__(self, name, model):
